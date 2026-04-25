@@ -2,8 +2,6 @@ const express = require('express');
 const path = require('path');
 const router = express.Router();
 
-// Path to views from app/routes/frontend/ → ../../../views/
-const viewsBase = path.join(__dirname, '../../../views');
 
 // Home
 router.get('/', (req, res) => {
