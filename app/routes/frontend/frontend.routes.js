@@ -7,8 +7,8 @@ const viewsBase = path.join(__dirname, '../../../views');
 
 // Home
 router.get('/', (req, res) => {
-  res.render(path.join(viewsBase, 'page/index.ejs'), {
-    layout: path.join(viewsBase, 'layouts/main.layout.ejs'),
+  res.render(path.join(__dirname, '../../../views/page/index.ejs'), {
+    layout: path.join(__dirname, '../../../views/layouts/main.layout.ejs'),
   });
 });
 
